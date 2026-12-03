@@ -6,7 +6,7 @@ A dashboard of dengue cases in Mandaluyong, Muntinlupa and Navotas from January 
 
 1. Install what the app needs (only needed the first time): `pip install -r requirements.txt`
 2. In the same folder as `app.py`, run: `python app.py`
-3. Open http://127.0.0.1:8051 in your browser.
+3. Open http://127.0.0.1:8051 in your browser
 
 That opens the dashboard (Views 1–3).
 
