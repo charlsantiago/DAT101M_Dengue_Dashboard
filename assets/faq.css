@@ -1,0 +1,80 @@
+/* Header buttons (? Guide / ❓ FAQ) and a plain single-column FAQ page. */
+
+.dashboard-header-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.faq-open-btn {
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 700;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    background: #ffffff;
+    color: var(--dlsu-green, #00703C);
+    cursor: pointer;
+    white-space: nowrap;
+}
+.faq-open-btn:hover { background: #ecfdf3; }
+
+.faq-view {
+    background: #ffffff;
+    margin: 0 0 2rem;
+}
+.faq-page {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 3rem;
+    background: #ffffff;
+    color: #1e293b;
+    font-family: inherit;
+    font-size: 1rem;
+    line-height: 1.55;
+}
+.faq-back {
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--dlsu-green, #00703C);
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0 0 1.25rem;
+    cursor: pointer;
+}
+.faq-back:hover { text-decoration: underline; }
+
+.faq-page-title {
+    margin: 0 0 1.75rem;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.25;
+}
+
+.faq-item { margin: 0 0 1.6rem; }
+.faq-item:last-child { margin-bottom: 0; }
+.faq-q {
+    margin: 0 0 0.45rem;
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.35;
+}
+.faq-a { color: #1e293b; }
+.faq-lead { margin: 0 0 0.4rem; }
+.faq-ul {
+    margin: 0;
+    padding-left: 1.25rem;
+    list-style-type: disc;
+}
+.faq-lead + .faq-ul { margin-top: 0.15rem; }
+.faq-li {
+    margin: 0 0 0.35rem;
+    padding-left: 0.15rem;
+}
+.faq-li:last-child { margin-bottom: 0; }
+.faq-a a { color: var(--dlsu-green, #00703C); }

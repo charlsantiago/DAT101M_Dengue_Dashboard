@@ -1,0 +1,52 @@
+/* User guide popup + header buttons for app_monthly.py (separate file; style.css is unchanged). */
+.header-btns { display: flex; gap: 0.5rem; align-items: center; }
+.trend-graph { width: 100%; }
+.guide-overlay {
+    position: fixed; inset: 0; z-index: 2000;
+    background: rgba(15, 23, 42, 0.55);
+    align-items: center; justify-content: center;
+    padding: 1rem;
+}
+.guide-box {
+    background: #fff; border-radius: 14px; width: min(760px, 100%);
+    max-height: 90vh; display: flex; flex-direction: column;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25); overflow: hidden;
+}
+.guide-head { background: var(--dlsu-green, #00703C); color: #fff; padding: 1rem 1.4rem; }
+.guide-head h2 { margin: 0 0 0.2rem; font-size: 1.25rem; }
+.guide-head p { margin: 0; opacity: 0.9; font-size: 0.9rem; }
+.guide-list {
+    padding: 1rem 1.4rem; overflow-y: auto;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem 1rem;
+}
+.guide-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 0.6rem 0.8rem; background: #f8fafc; }
+.guide-item h4 { margin: 0 0 0.25rem; font-size: 0.92rem; color: var(--dlsu-green, #00703C); }
+.guide-item p { margin: 0; font-size: 0.83rem; color: #334155; line-height: 1.35; }
+.guide-foot {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 0.8rem 1.4rem; border-top: 1px solid #e2e8f0;
+}
+.guide-check { font-size: 0.85rem; color: var(--muted, #64748b); }
+.guide-check input { accent-color: var(--dlsu-green, #00703C); }
+@media (max-width: 700px) { .guide-list { grid-template-columns: 1fr; } }
+
+/* Section header row: title left, radio options right (Trend over time) */
+.viz-head-row { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; flex-wrap: wrap; }
+.metric-radios.viz-head-radios { display: flex; flex-direction: row; flex-wrap: wrap; justify-content: flex-end; gap: 0.2rem 0.9rem; margin: 0; }
+.metric-radios.viz-head-radios label { white-space: nowrap; cursor: pointer; font-size: 0.85rem; }
+
+/* Trend over time: horizontal radio row above a full-width chart */
+.metric-radios.trend-radios {
+    display: flex; flex-direction: row; flex-wrap: wrap; align-items: center;
+    gap: 0.15rem 1.25rem; margin: 0.15rem 0 0.2rem;
+}
+.metric-radios.trend-radios label {
+    white-space: nowrap; cursor: pointer; font-size: 0.88rem; color: #334155;
+    display: flex; align-items: center; gap: 0.35rem;
+}
+.metric-radios.trend-radios input[type="radio"] { accent-color: var(--dlsu-green, #00703C); }
+.metric-radios.trend-radios label, .metric-radios.trend-radios label:has(input:checked) { color: #334155; }
+.metric-radios.trend-radios label:has(input:checked) { font-weight: 700; color: #0f172a; }
+.metric-radios.trend-radios input[type="radio"]:focus { outline: none; }
+.trend-zoom-tip { margin: 0.1rem 0 0.15rem; font-size: 0.78rem; }
+.trend-graph { width: 100%; }

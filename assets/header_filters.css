@@ -1,0 +1,112 @@
+/* Filters moved from the left sidebar into the dashboard header + References footer (app_monthly.py).
+   style.css / time_range.css keep their rules; this file overrides what changed. */
+.main-col { padding: 0 1.1rem 1.25rem; }
+
+/* Header: title | filter bar | Guide/FAQ, wrapping on narrower screens */
+.dashboard-header.dashboard-header-flex {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1.25rem;
+    position: relative;
+    z-index: 60;            /* keep the time range pop-over above the charts */
+    padding: 0.9rem 1.25rem;
+}
+.header-title { flex: 1 1 320px; min-width: 260px; }
+.header-title h1 { font-size: 1.5rem; }
+.header-btns { flex: 0 0 auto; }
+
+.header-filters {
+    flex: 0 1 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 0.5rem 0.75rem;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+    padding: 0.45rem 0.7rem 0.55rem;
+}
+.hf-item { display: flex; flex-direction: column; }
+.filter-label.hf-label {
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 0.72rem;
+    font-weight: 600;
+    margin: 0 0 0.2rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+.hf-city { width: 190px; }
+.hf-city .Select-control { min-height: 38px; }
+.hf-city .filter-dropdown { color: #0f172a; }
+.hf-time { width: 200px; }
+.hf-time .tr-picker { margin-bottom: 0; }
+.hf-time .tr-button { padding: 0.32rem 0.6rem; min-height: 38px; }
+.hf-metric .metric-radios.hf-radios {
+    flex-direction: row;
+    gap: 0.75rem;
+    margin: 0;
+    min-height: 38px;
+    align-items: center;
+    background: #fff;
+    border-radius: 8px;
+    padding: 0 0.7rem;
+}
+.hf-metric .metric-radios.hf-radios label { font-size: 0.85rem; white-space: nowrap; }
+.apply-btn.hf-apply {
+    width: auto;
+    margin: 0;
+    min-height: 38px;
+    padding: 0.45rem 1rem;
+    background: #fff;
+    color: var(--dlsu-green, #00703C);
+    box-shadow: none;
+    white-space: nowrap;
+}
+.apply-btn.hf-apply:hover { background: #ecfdf3; }
+
+/* Time range pop-over now opens under its button in the header (was fixed next to the sidebar) */
+.hf-time .tr-picker { position: relative; }
+.hf-time .tr-panel {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: auto;
+    right: 0;
+    width: 600px;
+    max-width: calc(100vw - 2rem);
+}
+
+/* References footer */
+.refs-footer {
+    margin-top: 0.4rem;
+    background: var(--card-bg, #fff);
+    border: 1px solid var(--border, #e2e8f0);
+    border-radius: 10px;
+    padding: 0.55rem 1rem 0.6rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 1rem;
+}
+.refs-header.refs-footer-title { padding: 0; font-size: 0.85rem; }
+.refs-list.refs-footer-list {
+    margin: 0;
+    padding-left: 1.2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.1rem 1.6rem;
+    font-size: 0.78rem;
+}
+
+@media (max-width: 900px) {
+    .header-filters { width: 100%; }
+    .hf-city, .hf-time { flex: 1 1 180px; width: auto; }
+    .hf-time .tr-panel { left: 0; right: auto; }
+}
+@media (max-width: 800px) {
+    .hf-time .tr-panel { position: static; width: 100%; max-width: none; }
+}
+
+/* The header text is white; reset it inside the pop-over and the dropdown so their text stays dark */
+.hf-time .tr-panel, .hf-city .dash-dropdown { color: #0f172a; }
+.hf-city .dash-dropdown { min-height: 38px; background: #fff; border-radius: 8px; }
+.hf-item { justify-content: flex-end; }

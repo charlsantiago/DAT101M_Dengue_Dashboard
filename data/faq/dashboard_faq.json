@@ -1,0 +1,664 @@
+{
+  "title": "Metro Manila Dengue Dashboard — FAQ",
+  "source": "Dashboard FAQ (v3)",
+  "blocks": [
+    {
+      "type": "note",
+      "text": "Answers about the current dashboard (Views 1–3)."
+    },
+    {
+      "type": "section",
+      "text": "Who this is for"
+    },
+    {
+      "type": "table",
+      "rows": [
+        {
+          "q": "Who should use this dashboard?",
+          "bullets": [
+            [
+              [
+                "City Health Offices (CHO / CESU)",
+                false
+              ],
+              [
+                " and ",
+                false
+              ],
+              [
+                "DOH dengue surveillance staff",
+                false
+              ],
+              [
+                " in Mandaluyong, Muntinlupa and Navotas.",
+                false
+              ]
+            ],
+            [
+              [
+                "City Environment and Natural Resources Office (CENRO)",
+                false
+              ],
+              [
+                ", for waste management.",
+                false
+              ]
+            ],
+            [
+              [
+                "City Engineering",
+                false
+              ],
+              [
+                ", for drainage declogging.",
+                false
+              ]
+            ]
+          ]
+        },
+        {
+          "q": "Who should use which view?",
+          "bullets": [
+            [
+              [
+                "View 1 Overview",
+                false
+              ],
+              [
+                ": how large the problem is, where it is, and when it peaks.",
+                false
+              ]
+            ],
+            [
+              [
+                "View 2 Drill down",
+                false
+              ],
+              [
+                ": which months in a chosen year rose above normal.",
+                false
+              ]
+            ],
+            [
+              [
+                "View 3 Explain",
+                false
+              ],
+              [
+                ": rainfall, climate, sanitation, flooding and crowding that often go with dengue.",
+                false
+              ]
+            ],
+            [
+              [
+                "CHO / CESU and DOH staff can use all of these views for surveillance and planning. CENRO can use the sanitation chart and the city report card; City Engineering can use the flooding charts.",
+                false
+              ]
+            ]
+          ]
+        },
+        {
+          "q": "Do these charts prove that rain or poor sanitation causes dengue?",
+          "bullets": [
+            [
+              [
+                "No. The charts show patterns that go together, not proof of cause.",
+                false
+              ]
+            ],
+            [
+              [
+                "For example, dengue is often higher after wetter months.",
+                false
+              ]
+            ],
+            [
+              [
+                "Use them to decide where and when to look, not to predict exact case counts.",
+                false
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "text": "How to find your way around"
+    },
+    {
+      "type": "table",
+      "rows": [
+        {
+          "q": "What are the views?",
+          "bullets": [
+            [
+              [
+                "The dashboard is organised as views, not steps.",
+                false
+              ]
+            ],
+            [
+              [
+                "View 1 Overview, View 2 Drill down and View 3 Explain.",
+                false
+              ]
+            ]
+          ]
+        },
+        {
+          "q": "What do the header controls do?",
+          "bullets": [
+            [
+              [
+                "City, Time range and Metric in the header apply to every view.",
+                false
+              ]
+            ],
+            [
+              [
+                "City",
+                false
+              ],
+              [
+                ": all three cities, all barangays, or one city by barangay. Click ",
+                false
+              ],
+              [
+                "Apply filters",
+                false
+              ],
+              [
+                " after you change the city.",
+                false
+              ]
+            ],
+            [
+              [
+                "Time range",
+                false
+              ],
+              [
+                ": pick a quick range (Last 12 months, a single year, All time) or a custom start and end month. Quick ranges apply at once; a custom range needs Apply inside the picker.",
+                false
+              ]
+            ],
+            [
+              [
+                "Metric",
+                false
+              ],
+              [
+                ": ",
+                false
+              ],
+              [
+                "Rate / 100k",
+                false
+              ],
+              [
+                " compares cities of different size; ",
+                false
+              ],
+              [
+                "Total cases",
+                false
+              ],
+              [
+                " sizes the workload (beds, test kits, field teams, clean-up crews).",
+                false
+              ]
+            ]
+          ]
+        },
+        {
+          "q": "How do I watch the months unfold?",
+          "bullets": [
+            [
+              [
+                "In View 1, use ▶ Play to animate month by month.",
+                false
+              ]
+            ],
+            [
+              [
+                "Use ⏮ Back one month and Forward one month ⏭ to step, and the speed radios to go faster or slower.",
+                false
+              ]
+            ],
+            [
+              [
+                "Replay starts again from the first month; Full view shows the whole selected range.",
+                false
+              ]
+            ]
+          ]
+        },
+        {
+          "q": "How do I pick a year?",
+          "bullets": [
+            [
+              [
+                "In View 2, use the Year dropdown or a Quick pick chip.",
+                false
+              ]
+            ],
+            [
+              [
+                "A star (★) marks a spike year (above the long-run mean plus one standard deviation).",
+                false
+              ]
+            ],
+            [
+              [
+                "A triangle (▲) marks a year that was above average.",
+                false
+              ]
+            ],
+            [
+              [
+                "There is no separate Detect view.",
+                false
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "text": "View 1 Overview"
+    },
+    {
+      "type": "table",
+      "rows": [
+        {
+          "q": "What does Overview show?",
+          "bullets": [
+            [
+              [
+                "KPI cards: total cases, average monthly rate, highest-rate city, and peak outbreak month.",
+                false
+              ]
+            ],
+            [
+              [
+                "Disease Burden: diseases ranked by cases, with a stacked bar coloured by city.",
+                false
+              ]
+            ],
+            [
+              [
+                "Trend over time: switch Monthly trend or Seasonality (City/Year).",
+                false
+              ]
+            ],
+            [
+              [
+                "Geographic risk map: click a city to see barangay estimates.",
+                false
+              ]
+            ]
+          ]
+        },
+        {
+          "q": "How do I use Trend over time?",
+          "bullets": [
+            [
+              [
+                "Monthly trend",
+                false
+              ],
+              [
+                ": a line for each city across months. Drag or scroll to zoom into months; double-click to zoom back out to years. Shaded bands mark known outbreak years.",
+                false
+              ]
+            ],
+            [
+              [
+                "Seasonality (City/Year)",
+                false
+              ],
+              [
+                ": grouped bars for each calendar month, stacked by year. See the next question.",
+                false
+              ]
+            ]
+          ],
+          "lead": [
+            [
+              "Two options sit above the chart:",
+              false
+            ]
+          ]
+        },
+        {
+          "q": "How do I read the Seasonality (City/Year) chart?",
+          "bullets": [
+            [
+              [
+                "Each calendar month has one group of three bars, left to right: Mandaluyong (gold), Muntinlupa (orange), Navotas (dark red).",
+                false
+              ]
+            ],
+            [
+              [
+                "Each city’s bar is stacked by year, with a thin white line between years and a slightly paler shade for older years.",
+                false
+              ]
+            ],
+            [
+              [
+                "The height is total cases in that month across the years in your time range (rates are not stacked).",
+                false
+              ]
+            ],
+            [
+              [
+                "Hover a segment to see the city, month, year and cases.",
+                false
+              ]
+            ]
+          ]
+        },
+        {
+          "q": "Are barangay values on the map exact counts?",
+          "bullets": [
+            [
+              [
+                "No. Dengue is reported per city.",
+                false
+              ]
+            ],
+            [
+              [
+                "Barangay figures are estimates: the city’s cases are split by each barangay’s share of the population.",
+                false
+              ]
+            ],
+            [
+              [
+                "Use them to see where the estimated burden is higher, not as official barangay case counts.",
+                false
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "text": "View 2 Drill down"
+    },
+    {
+      "type": "table",
+      "rows": [
+        {
+          "q": "What does Drill down show?",
+          "bullets": [
+            [
+              [
+                "Monthly dengue for the year you picked, shown as stacked city bars.",
+                false
+              ]
+            ],
+            [
+              [
+                "The dashed line is the average of the same month in the other years.",
+                false
+              ]
+            ],
+            [
+              [
+                "The red dotted line is an alert threshold: the average plus one standard deviation of the other years.",
+                false
+              ]
+            ],
+            [
+              [
+                "Months above that threshold are shaded, with a small triangle above the bar.",
+                false
+              ]
+            ],
+            [
+              [
+                "This threshold is a guide only, not an official DOH alert rule.",
+                false
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "text": "View 3 Explain"
+    },
+    {
+      "type": "table",
+      "rows": [
+        {
+          "q": "What does Explain show?",
+          "bullets": [
+            [
+              [
+                "A typical year’s rainfall next to dengue, a precipitation map, and wet months versus dry months.",
+                false
+              ]
+            ],
+            [
+              [
+                "Humidity and temperature through the year, and big rain years versus big dengue years.",
+                false
+              ]
+            ],
+            [
+              [
+                "A neighbourhood section: report card, sanitation, flooding and standing water, and crowding and health access.",
+                false
+              ]
+            ]
+          ]
+        },
+        {
+          "q": "How can CENRO use the sanitation charts?",
+          "bullets": [
+            [
+              [
+                "The sanitation chart shows mapped public toilets, water supply points and waste and recycling points per 100,000 residents, from OpenStreetMap.",
+                false
+              ]
+            ],
+            [
+              [
+                "The city report card also includes these and other neighbourhood conditions.",
+                false
+              ]
+            ],
+            [
+              [
+                "Use them to see which city has fewer mapped toilets, water points or waste sites when planning waste management and clean-up.",
+                false
+              ]
+            ],
+            [
+              [
+                "The counts are only what volunteers have mapped, so they are incomplete.",
+                false
+              ]
+            ]
+          ]
+        },
+        {
+          "q": "How can City Engineering use the flooding charts?",
+          "bullets": [
+            [
+              [
+                "The chart shows the share of land (where people live) at medium or high flood hazard, from Project NOAH.",
+                false
+              ]
+            ],
+            [
+              [
+                "The left panel is a big storm (a 25-year flood); the right is a common storm (a 5-year flood).",
+                false
+              ]
+            ],
+            [
+              [
+                "Darker blue is high hazard; lighter blue is medium hazard.",
+                false
+              ]
+            ],
+            [
+              [
+                "Cities are left to right: Mandaluyong, Muntinlupa, Navotas.",
+                false
+              ]
+            ],
+            [
+              [
+                "Use this when planning drainage declogging and work in flood-prone areas.",
+                false
+              ]
+            ]
+          ]
+        },
+        {
+          "q": "What does the city report card show?",
+          "bullets": [
+            [
+              [
+                "Each row is a city, in the usual order: Mandaluyong, Muntinlupa, Navotas.",
+                false
+              ]
+            ],
+            [
+              [
+                "Each column is a condition, including dengue.",
+                false
+              ]
+            ],
+            [
+              [
+                "Softer sage or gold cells are better among the three cities; warmer terracotta cells are worse.",
+                false
+              ]
+            ],
+            [
+              [
+                "Hover a cell for the value and whether that city is best, middle or worst on that condition.",
+                false
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "text": "Colours"
+    },
+    {
+      "type": "table",
+      "rows": [
+        {
+          "q": "What do the colours mean?",
+          "bullets": [
+            [
+              [
+                "Every chart uses the same palette.",
+                false
+              ]
+            ],
+            [
+              [
+                "Cities, left to right and in legends: Mandaluyong gold, Muntinlupa orange, Navotas dark red.",
+                false
+              ]
+            ],
+            [
+              [
+                "Dengue (when not split by city) is orange; spikes, peaks and the alert threshold use the darker red.",
+                false
+              ]
+            ],
+            [
+              [
+                "Weather (rain, humidity, temperature and flood hazard) uses blues — lighter means less, darker means more. Temperature is a dark slate blue, not red.",
+                false
+              ]
+            ],
+            [
+              [
+                "Maps use a warm gold-to-red scale for dengue and a blue scale for rain (sand to blue for the SPI-3 dryness/wetness index).",
+                false
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "text": "Data"
+    },
+    {
+      "type": "table",
+      "rows": [
+        {
+          "q": "What data does the dashboard use?",
+          "bullets": [
+            [
+              [
+                "Dengue and other disease cases come from DOH PIDSR weekly city reports, grouped into months, for January 2008 to December 2022.",
+                false
+              ]
+            ],
+            [
+              [
+                "Population is from WorldPop (the 2020 figure is reused for 2021–2022).",
+                false
+              ]
+            ],
+            [
+              [
+                "Climate (rainfall, humidity, temperature, SPI-3) is from Project CCHAIN, averaged to city level.",
+                false
+              ]
+            ],
+            [
+              [
+                "Neighbourhood layers are snapshots (OpenStreetMap, Google Open Buildings, Project NOAH, Mapbox, DOH facilities, WorldPop), averaged to city level by population.",
+                false
+              ]
+            ]
+          ]
+        },
+        {
+          "q": "What should I keep in mind about the data?",
+          "bullets": [
+            [
+              [
+                "Barangay map values are estimates (city cases are split by population share).",
+                false
+              ]
+            ],
+            [
+              [
+                "OpenStreetMap sanitation counts are incomplete.",
+                false
+              ]
+            ],
+            [
+              [
+                "Neighbourhood layers are the latest snapshot, not a time series, so they do not change when you move the time range.",
+                false
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

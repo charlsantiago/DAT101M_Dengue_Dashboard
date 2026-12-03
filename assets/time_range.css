@@ -1,0 +1,273 @@
+/* ---------- Databricks-style time range picker (monthly dashboard) ----------
+   Separate file so the original style.css stays untouched. Dash loads every
+   .css file in assets/ automatically. Uses the DLSU colours from style.css. */
+
+/* Lift the sidebar above the charts so the floating panel is not hidden behind them */
+.sidebar {
+    z-index: 50;
+}
+
+.tr-picker {
+    position: relative;
+    margin-bottom: 0.75rem;
+}
+
+/* The button that shows the current range */
+.tr-button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.5rem 0.65rem;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: left;
+    font-family: inherit;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+.tr-button:hover {
+    border-color: var(--dlsu-green, #00703C);
+}
+.tr-button:focus {
+    outline: none;
+    border-color: var(--dlsu-green, #00703C);
+    box-shadow: 0 0 0 3px rgba(0, 112, 60, 0.15);
+}
+.tr-icon {
+    font-size: 1rem;
+}
+.tr-button-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+    min-width: 0;
+}
+.tr-button-label {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--dlsu-green, #00703C);
+}
+.tr-button-range {
+    font-size: 0.76rem;
+    color: var(--muted, #64748b);
+    font-variant-numeric: tabular-nums;
+}
+.tr-caret {
+    color: var(--muted, #64748b);
+    font-size: 0.8rem;
+}
+
+/* The pop-over panel. 'fixed' so it can float over the charts
+   (the sidebar scrolls, which would otherwise clip it). */
+.tr-panel {
+    position: fixed;
+    top: 96px;
+    left: calc(var(--sidebar-w, 270px) + 4px);
+    z-index: 1000;
+    width: 600px;
+    gap: 0;
+    background: #ffffff;
+    border: 1px solid var(--border, #e2e8f0);
+    border-radius: 10px;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.18);
+    overflow: visible;
+}
+.tr-col {
+    padding: 0.85rem 0.95rem;
+}
+.tr-col-quick {
+    width: 48%;
+    border-right: 1px solid var(--border, #e2e8f0);
+}
+.tr-col-custom {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.tr-section-title {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted, #64748b);
+    margin: 0.1rem 0 0.45rem;
+}
+.tr-section-title:not(:first-child) {
+    margin-top: 0.8rem;
+}
+
+/* Quick ranges list */
+.tr-quick-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.tr-quick-btn {
+    text-align: left;
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    padding: 0.42rem 0.55rem;
+    font-size: 0.86rem;
+    color: #1e293b;
+    cursor: pointer;
+    font-family: inherit;
+}
+.tr-quick-btn:hover {
+    background: rgba(0, 112, 60, 0.08);
+    color: var(--dlsu-green, #00703C);
+}
+
+/* Single-year chips */
+.tr-year-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+}
+.tr-year-btn {
+    background: #f8fafc;
+    border: 1px solid var(--border, #e2e8f0);
+    border-radius: 6px;
+    padding: 0.28rem 0;
+    font-size: 0.78rem;
+    color: #334155;
+    cursor: pointer;
+    font-family: inherit;
+}
+.tr-year-btn:hover {
+    border-color: var(--dlsu-green, #00703C);
+    color: var(--dlsu-green, #00703C);
+    background: rgba(0, 112, 60, 0.06);
+}
+
+/* Custom range */
+.tr-field-label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #334155;
+    margin: 0.35rem 0 0.25rem;
+}
+.tr-dropdown {
+    font-size: 0.86rem;
+}
+.tr-month-row {
+    display: flex;
+    gap: 0.4rem;
+}
+.tr-dd-month {
+    flex: 1;
+}
+.tr-dd-year {
+    flex: 1.2;
+}
+/* Month slider inside the Custom range section (DLSU green) */
+.tr-slider-wrap {
+    padding: 0.15rem 0.1rem 0;
+}
+.tr-slider {
+    margin: 0.1rem 0 0;
+}
+.tr-slider .dash-slider-range,
+.tr-slider .rc-slider-track {
+    background-color: var(--dlsu-green, #00703C) !important;
+}
+.tr-slider .dash-slider-thumb,
+.tr-slider .rc-slider-handle {
+    background-color: #ffffff !important;
+    border: 2px solid var(--dlsu-green, #00703C) !important;
+    box-shadow: 0 1px 3px rgba(0, 112, 60, 0.3);
+}
+.tr-slider .dash-slider-thumb:focus-visible,
+.tr-slider .rc-slider-handle:focus {
+    box-shadow: 0 0 0 4px rgba(0, 112, 60, 0.2) !important;
+    outline: none;
+}
+.tr-slider .dash-slider-mark,
+.tr-slider .rc-slider-mark-text {
+    font-size: 0.68rem;
+    color: var(--muted, #64748b);
+}
+.tr-slider-values {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    margin-top: 0.35rem;
+}
+.tr-slider-chip {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--dlsu-green, #00703C);
+    background: rgba(0, 112, 60, 0.08);
+    border-radius: 999px;
+    padding: 0.12rem 0.55rem;
+    font-variant-numeric: tabular-nums;
+}
+.tr-slider-arrow {
+    color: var(--muted, #64748b);
+    font-size: 0.8rem;
+}
+
+.tr-hint {
+    font-size: 0.74rem;
+    color: var(--muted, #64748b);
+    margin-top: 0.55rem;
+}
+.tr-error {
+    min-height: 1.1rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #b91c1c;
+    margin-top: 0.35rem;
+}
+.tr-actions {
+    margin-top: auto;
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    padding-top: 0.5rem;
+}
+.tr-btn-primary,
+.tr-btn-secondary {
+    padding: 0.45rem 1rem;
+    border-radius: 7px;
+    font-size: 0.86rem;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+}
+.tr-btn-primary {
+    background: var(--dlsu-green, #00703C);
+    color: #ffffff;
+    border: none;
+}
+.tr-btn-primary:hover {
+    background: var(--dlsu-green-dark, #005a30);
+}
+.tr-btn-secondary {
+    background: #ffffff;
+    color: #334155;
+    border: 1px solid #cbd5e1;
+}
+.tr-btn-secondary:hover {
+    background: #f1f5f9;
+}
+
+/* Small screens: show the panel inline under the button instead of floating */
+@media (max-width: 800px) {
+    .tr-panel {
+        position: static;
+        width: 100%;
+        flex-direction: column;
+        margin-top: 0.4rem;
+    }
+    .tr-col-quick {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid var(--border, #e2e8f0);
+    }
+}

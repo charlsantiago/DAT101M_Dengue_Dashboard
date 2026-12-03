@@ -1,0 +1,58 @@
+/* Play / Pause animation bar for app_monthly.py (separate file; style.css is unchanged). */
+.anim-bar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.1rem;
+    background: var(--card-bg, #fff);
+    border: 1px solid var(--border, #e2e8f0);
+    border-radius: 10px;
+    padding: 0.6rem 1rem;
+    margin-bottom: 0.9rem;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+.anim-buttons { display: flex; gap: 0.45rem; }
+.anim-btn {
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 0.42rem 0.8rem;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    color: var(--text, #1e293b);
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+}
+.anim-btn:hover { border-color: var(--dlsu-green, #00703C); }
+.anim-btn-primary {
+    min-width: 96px;
+    background: var(--dlsu-green, #00703C);
+    border-color: var(--dlsu-green, #00703C);
+    color: #fff;
+}
+.anim-btn-primary:hover { background: var(--dlsu-green-dark, #005a30); }
+.anim-speed { display: flex; align-items: center; gap: 0.45rem; font-size: 0.85rem; }
+.anim-speed-label { color: var(--muted, #64748b); font-weight: 600; }
+.anim-speed-radios label { margin-right: 0.55rem; cursor: pointer; }
+.anim-speed-radios input { margin-right: 0.2rem; accent-color: var(--dlsu-green, #00703C); }
+.anim-status { flex: 1; min-width: 260px; }
+.anim-label {
+    font-size: 0.85rem;
+    color: var(--text, #1e293b);
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 0.3rem;
+}
+.anim-progress {
+    height: 6px;
+    background: #e2e8f0;
+    border-radius: 999px;
+    overflow: hidden;
+}
+.anim-progress-fill {
+    height: 100%;
+    background: var(--dlsu-green, #00703C);
+    border-radius: 999px;
+    transition: width 0.3s ease;
+}
+
